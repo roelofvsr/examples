@@ -1,4 +1,4 @@
-apiVersion: argoproj.io/v1alpha1
+apiVersion: adfdfdfrgoproj.io/v1alpha1
 kind: Application
 metadata:
   name: myapp-argo-application
@@ -9,7 +9,7 @@ spec:
   source:
     repoURL: https://github.com/roelofvsr/examples.git
     targetRevision: HEAD
-    path: dev
+    path: devv
   destination: 
     server: https://kubernetes.default.svc
     namespace: myapp
