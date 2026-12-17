@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: demo
+  namespace: argocd
+spec:
+  description: Demo apps
+  sourceRepos:
+    - https://github.com/roelofvsr/examples.git   # '*' = any repo
+  destinations:
+    - server: https://kubernetes.default.svc  # '*' = any cluster
+      namespace: '*'                          # '*' = any namespace
+  clusterResourceWhitelist:                   # needed if apps create NS, CRDs, etc.
+    - group: ''
+      kind: Namespace
+  namespaceResourceBlacklist:
+    - group: ''
+      kind: ResourceQuota
