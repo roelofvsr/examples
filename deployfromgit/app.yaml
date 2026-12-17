@@ -4,12 +4,12 @@ metadata:
   name: myapp-argo-application
   namespace: argocd
 spec:
-  project: default
+  project: defaulut
 
   source:
     repoURL: https://github.com/roelofvsr/examples.git
     targetRevision: HEAD
-    path: dev
+    path: devv
   destination: 
     server: https://kubernetes.default.svc
     namespace: myapp
