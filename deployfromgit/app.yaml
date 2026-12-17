@@ -4,7 +4,7 @@ metadata:
   name: myapp-argo-application
   namespace: argocd
 spec:
-  project: default
+  project: defaultt
 
   source:
     repoURL: https://github.com/roelofvsr/examples.git
